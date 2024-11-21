@@ -1,0 +1,18 @@
+# Default evaluation config
+audio:
+  sample_rate: 16000
+  max_duration: 10.0  # seconds
+
+tokenizers:
+  - name: encodec
+    ckpt: null
+    bandwidth: 6.0
+  - name: speechtokenizer
+    ckpt: null
+
+metrics:
+  - pesq
+  - stoi
+  - mel_distance
+
+output_dir: ./results
