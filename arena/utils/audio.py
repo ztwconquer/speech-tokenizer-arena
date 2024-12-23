@@ -40,6 +40,16 @@ def load_audio(
     return audio, sr
 
 
+def resample_for_tokenizer(audio: torch.Tensor, src_sr: int, tokenizer_sr: int) -> torch.Tensor:
+    """Resample audio to match a specific tokenizer's expected sample rate.
+    Some tokenizers (e.g. EnCodec) use 24kHz while others use 16kHz.
+    """
+    if src_sr == tokenizer_sr:
+        return audio
+    resampler = torchaudio.transforms.Resample(src_sr, tokenizer_sr)
+    return resampler(audio)
+
+
 def normalize_audio(audio: torch.Tensor, target_db: float = -20.0) -> torch.Tensor:
     """Normalize audio to target dB level."""
     rms = torch.sqrt(torch.mean(audio ** 2))
