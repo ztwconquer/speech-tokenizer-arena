@@ -2,11 +2,13 @@ from .base import BaseTokenizer
 from .encodec_wrapper import EnCodecTokenizer
 from .speechtokenizer_wrapper import SpeechTokenizerWrapper
 from .xcodec_wrapper import XCodecTokenizer
+from .dac_wrapper import DACTokenizer
 
 TOKENIZER_REGISTRY = {
     "encodec": EnCodecTokenizer,
     "speechtokenizer": SpeechTokenizerWrapper,
     "xcodec": XCodecTokenizer,
+    "dac": DACTokenizer,
 }
 
 
