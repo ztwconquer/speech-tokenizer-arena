@@ -117,6 +117,7 @@ class ArenaRunner:
         return results
 
     def run(self, compute_semantic: bool = True, compute_speaker: bool = True):
+        # TODO: actually gate the semantic/speaker computation on these flags
         """Run full evaluation across all tokenizers and audio files."""
         audio_files = self._collect_audio_files()
         print(f"Evaluating {len(self.tokenizers)} tokenizers on {len(audio_files)} audio files")
