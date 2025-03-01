@@ -1,0 +1,16 @@
+# Quick smoke test - only acoustic metrics, fewer samples
+audio:
+  sample_rate: 16000
+  max_duration: 5.0
+
+tokenizers:
+  - name: encodec
+    bandwidth: 3.0
+  - name: encodec
+    bandwidth: 6.0
+
+metrics:
+  - pesq
+  - stoi
+
+output_dir: ./results/quick

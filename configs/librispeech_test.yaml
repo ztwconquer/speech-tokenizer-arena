@@ -1,0 +1,20 @@
+# Eval config for LibriSpeech test-clean
+audio:
+  sample_rate: 16000
+  max_duration: 15.0
+
+tokenizers:
+  - name: encodec
+    bandwidth: 6.0
+  - name: speechtokenizer
+  - name: dac
+    model_type: "16khz"
+
+metrics:
+  - pesq
+  - stoi
+  - mcd
+  - semantic_sim
+  - speaker_sim
+
+output_dir: ./results/librispeech_test
