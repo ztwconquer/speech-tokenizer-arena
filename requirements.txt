@@ -2,7 +2,16 @@ torch>=2.0.0
 torchaudio>=2.0.0
 numpy
 soundfile
-librosa
-matplotlib
+librosa>=0.10.0
+matplotlib>=3.5
 pandas
 tqdm
+pyyaml
+# optional but recommended:
+# pesq
+# pystoi
+# jiwer
+# speechbrain
+# transformers
+# encodec
+# descript-audio-codec
