@@ -3,12 +3,14 @@ from .encodec_wrapper import EnCodecTokenizer
 from .speechtokenizer_wrapper import SpeechTokenizerWrapper
 from .xcodec_wrapper import XCodecTokenizer
 from .dac_wrapper import DACTokenizer
+from .wavtokenizer_wrapper import WavTokenizerWrapper
 
 TOKENIZER_REGISTRY = {
     "encodec": EnCodecTokenizer,
     "speechtokenizer": SpeechTokenizerWrapper,
     "xcodec": XCodecTokenizer,
     "dac": DACTokenizer,
+    "wavtokenizer": WavTokenizerWrapper,
 }
 
 
