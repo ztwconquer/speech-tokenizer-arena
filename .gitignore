@@ -14,7 +14,7 @@ venv/
 *.wav
 *.flac
 *.mp3
-data/
+/data/
 outputs/
 wandb/
 *.pt
