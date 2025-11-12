@@ -1,0 +1,29 @@
+# Full evaluation with all tokenizers and metrics
+audio:
+  sample_rate: 16000
+  max_duration: 15.0
+
+tokenizers:
+  - name: encodec
+    bandwidth: 6.0
+  - name: encodec
+    bandwidth: 3.0
+  - name: speechtokenizer
+  - name: dac
+    model_type: "16khz"
+  # uncomment if you have xcodec/wavtokenizer checkpoints:
+  # - name: xcodec
+  #   config_path: /path/to/config.yaml
+  # - name: wavtokenizer
+  #   config_path: /path/to/config.yaml
+
+metrics:
+  - pesq
+  - stoi
+  - mcd
+  - snr
+  - semantic_sim
+  - speaker_sim
+  - token_stats
+
+output_dir: ./results/full_eval
