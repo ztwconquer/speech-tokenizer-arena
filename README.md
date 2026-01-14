@@ -74,6 +74,12 @@ python scripts/benchmark_latency.py --tokenizers encodec dac speechtokenizer --d
 2. Implement `encode()`, `decode()`, `load_model()`, and the properties
 3. Register it in `arena/tokenizers/__init__.py`
 
+## Notes
+
+- For X-Codec and WavTokenizer, you need to manually clone their repos and provide checkpoint paths in the config.
+- The semantic and speaker similarity metrics require GPU and will load additional models (HuBERT, ECAPA-TDNN).
+- Metrics like PESQ need the `pesq` package which requires Python 3.8+.
+
 ## License
 
 MIT
