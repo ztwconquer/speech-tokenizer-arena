@@ -121,6 +121,7 @@ class ArenaRunner:
         """Run full evaluation across all tokenizers and audio files."""
         audio_files = self._collect_audio_files()
         print(f"Evaluating {len(self.tokenizers)} tokenizers on {len(audio_files)} audio files")
+        # print(f"DEBUG: tokenizers = {[t.name for t in self.tokenizers]}")
 
         all_results = {}
 
